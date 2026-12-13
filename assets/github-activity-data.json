@@ -1,14 +1,10 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "year": 2026,
   "streak": 76,
-  "contributions": 492,
-  "active30": 30,
+  "contributions": 493,
+  "active30": 29,
   "last30": [
-    {
-      "date": "2026-11-13",
-      "count": 8
-    },
     {
       "date": "2026-11-14",
       "count": 4
@@ -123,7 +119,11 @@
     },
     {
       "date": "2026-12-12",
-      "count": 1
+      "count": 2
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0
     }
   ],
   "external": 11,
@@ -230,7 +230,7 @@
     }
   ],
   "sources": [
-    "https://github.com/users/miteshanshu/contributions?from=2026-01-01&to=2026-12-12",
+    "https://github.com/users/miteshanshu/contributions?from=2026-01-01&to=2026-12-13",
     "https://api.github.com/users/miteshanshu/repos",
     "https://api.github.com/search/issues?q=author%3Amiteshanshu+is%3Apr+is%3Amerged+is%3Apublic"
   ]
