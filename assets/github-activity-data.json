@@ -1,9 +1,9 @@
 {
   "date": "2026-12-14",
   "year": 2026,
-  "streak": 77,
-  "contributions": 494,
-  "active30": 29,
+  "streak": 78,
+  "contributions": 497,
+  "active30": 30,
   "last30": [
     {
       "date": "2026-11-15",
@@ -123,7 +123,7 @@
     },
     {
       "date": "2026-12-14",
-      "count": 0
+      "count": 3
     }
   ],
   "external": 11,
@@ -140,15 +140,16 @@
     "Communities"
   ],
   "languages": {
-    "JavaScript": 52.8,
-    "TypeScript": 31.3,
-    "CSS": 7.0,
-    "C#": 4.3,
-    "PLpgSQL": 1.6,
-    "HTML": 1.4,
-    "Python": 1.0,
-    "Java": 0.5,
-    "PowerShell": 0.1
+    "Java": 79.7,
+    "JavaScript": 7.2,
+    "Mermaid": 6.8,
+    "TypeScript": 4.2,
+    "CSS": 1.0,
+    "C#": 0.6,
+    "PLpgSQL": 0.2,
+    "HTML": 0.2,
+    "Python": 0.1,
+    "PowerShell": 0.0
   },
   "external_prs": [
     {
